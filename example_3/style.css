@@ -1,0 +1,28 @@
+.h1{
+    font-size: 100px;
+    text-align: center;
+    margin: 100px;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.body {
+    background-color: lightseagreen;
+    font-family: Arial, sans-serif;
+}
+
+.Gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 500px );
+    gap: 50px;
+    justify-content: center;
+    box-shadow: 20px 20px 25px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+.img1 {
+    width: 500 px;
+    height: 500 px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    grid-template-columns: 2000px;
+}
+

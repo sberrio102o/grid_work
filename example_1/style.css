@@ -1,0 +1,11 @@
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    color: #ffffffff;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+}
+.background{
+    background-color: solid #000000;
+}

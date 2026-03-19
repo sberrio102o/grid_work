@@ -1,0 +1,33 @@
+.servicios{
+display: grid;
+grid-template-columns: minmax(100px, 5fr)1fr;
+gap: 20px;
+}
+.card{
+background-color: white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0px 15px 15px rgba(0,0,0,0.1);
+}
+
+.body{
+    font-family: Arial;
+    background: #f2f4f7;
+    text-align: center;
+}
+
+.h1{
+    margin: 40px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    gap: 40px;
+    width: 80%;
+    margin: auto;
+}
+
+.img{
+    width: 100%;
+}
